@@ -1,3 +1,0 @@
-/home/matvey/cpp-postgres-students/build/CMakeFiles/rebuild_cache.dir
-/home/matvey/cpp-postgres-students/build/CMakeFiles/edit_cache.dir
-/home/matvey/cpp-postgres-students/build/CMakeFiles/students_app.dir
